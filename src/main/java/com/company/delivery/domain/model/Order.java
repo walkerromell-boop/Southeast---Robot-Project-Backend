@@ -1,5 +1,8 @@
 package com.company.delivery.domain.model;
 
+import java.util.ArrayList;
+import java.util.List;
+
 /**
  * Represents an order in the delivery system.
  *
@@ -25,6 +28,8 @@ package com.company.delivery.domain.model;
  */
 public class Order {
 
+}
+
     // ==========================================================================
     // PLACEHOLDER - No implementation yet
     // ==========================================================================
@@ -47,4 +52,4 @@ public class Order {
     // - calculateTotal()
     // ==========================================================================
 
-}
+

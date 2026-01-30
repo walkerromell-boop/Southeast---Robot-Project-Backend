@@ -49,10 +49,7 @@ public class Drink implements GetVaule{private String drinkName;
         return drinkPrice;
     }
 
-    @Override
-    public double getValue() {
-        return drinkPrice;
-    }
+
 
     @Override
     public String toString() {
